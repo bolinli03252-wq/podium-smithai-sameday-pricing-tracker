@@ -1,11 +1,16 @@
 vendor,advertised_price_usd,real_world_monthly_usd,annual_contract_required,cap_or_overage,spanish_surcharge,chinese_owner_summary,star71_keep_number,google_review_and_schema
 CallLume,399-699,399-699,false,Unlimited flat rate (zero overages),0,true,true,true
 Podium,399-599,500-899+,true,12-month MSA 8.1 30-day auto-renew + add-ons/seats,Paid add-on,false,Porting common,Review SMS only
+Avoca,Hidden enterprise,1000-3500+,true,Mandatory annual + ~$600 setup + volume overage risk,0,false,ServiceTitan rollout (2-4 wks),false
 Sameday,449-789,449-1125+,false,500-min ($449) / 1000-min ($789) + overages,0,false,CRM onboarding,false
 Smith.ai,300,650-1600+,false,30 calls max; $11.50/call overage + $1.50 booking,$1.00/call,false,Forwarding/setup,false
 Ruby,245+,500-1200+,false,Strict per-minute bundles incl wrap-up,Varies,false,Forwarding,false
 Hatch,Hidden,500+,true,Mandatory annual contract + usage billing,Manual,false,CRM required,false
+Broadly,249+,249-449+,true,12-month auto-renewal lock-in reports (BBB/Reddit),Limited,false,Varies,Review links only
+LeadTruffle,Hidden demo-gated,149+,false,Scales by lead volume; dedicated 10DLC needs Growth tier,0,false,Onboarding required,false
+NiceJob,75-135,75-135+,false,Pure review tool; Sites add-on 36-mo export lock + 6-mo cooldown,0,false,Not a phone dispatch desk,Review links/widgets only
 Goodcall,79-299,79-299+,false,100/500/2000 unique callers + $0.15-$0.79 overage,0,false,Web form,false
+SkipCalls,30-99,30-99,false,Mobile app; promo minute limits; no HIPAA/photo triage,0,false,Forwarding,false
 Aibrify Desk,179,179+,false,400 min cap + $0.30/min overage,0,Voice only,Forwarding,Extra paid add-on
-Welvoca,99-249,99-249+,false,200/600 min cap + $99 setup (PayPal),0,Voice only,Forwarding,false
+Welvoca,99-249,99-249+,false,200/600 min cap + $99 setup (China entity / PayPal),0,Voice only,Forwarding,false
 Voxgard,249-549,249-549+,false,300/1000 min + $0.05/SMS + $0.15/MMS,0,Voice only,Forwarding,false
