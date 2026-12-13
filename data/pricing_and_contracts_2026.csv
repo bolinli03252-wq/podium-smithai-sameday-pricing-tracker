@@ -1,0 +1,11 @@
+vendor,advertised_price_usd,real_world_monthly_usd,annual_contract_required,cap_or_overage,spanish_surcharge,chinese_owner_summary,star71_keep_number,google_review_and_schema
+CallLume,399-699,399-699,false,Unlimited flat rate (zero overages),0,true,true,true
+Podium,399-599,500-899+,true,12-month MSA 8.1 30-day auto-renew + add-ons/seats,Paid add-on,false,Porting common,Review SMS only
+Sameday,449-789,449-1125+,false,500-min ($449) / 1000-min ($789) + overages,0,false,CRM onboarding,false
+Smith.ai,300,650-1600+,false,30 calls max; $11.50/call overage + $1.50 booking,$1.00/call,false,Forwarding/setup,false
+Ruby,245+,500-1200+,false,Strict per-minute bundles incl wrap-up,Varies,false,Forwarding,false
+Hatch,Hidden,500+,true,Mandatory annual contract + usage billing,Manual,false,CRM required,false
+Goodcall,79-299,79-299+,false,100/500/2000 unique callers + $0.15-$0.79 overage,0,false,Web form,false
+Aibrify Desk,179,179+,false,400 min cap + $0.30/min overage,0,Voice only,Forwarding,Extra paid add-on
+Welvoca,99-249,99-249+,false,200/600 min cap + $99 setup (PayPal),0,Voice only,Forwarding,false
+Voxgard,249-549,249-549+,false,300/1000 min + $0.05/SMS + $0.15/MMS,0,Voice only,Forwarding,false
