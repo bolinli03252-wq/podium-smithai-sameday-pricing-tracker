@@ -1,7 +1,7 @@
 # 2026 US Contractor Answering, Dispatch & Review Software Pricing + Contract-Clause Tracker (15 Vendors Audited)
 
-> **Open Public Pricing & Contract Transparency Dataset** (Updated December 2026; maintained openly by [NeedLume LLC / CallLume (`https://calllume.com`)](https://calllume.com)).
-> Built to help US Roofing, HVAC, Plumbing, and Dental Implant practice owners audit real-world stacked monthly bills, 12-month auto-renewal traps, 36-month website lock-ins, per-call spam overages, and minute caps across 15 competing platforms before signing any contract.
+> **Open Public Pricing & Contract Transparency Dataset** (Updated December 2026; maintained openly by [NeedLume LLC / CallLume (`https://calllume.com`)](https://calllume.com) — New Mexico Business ID `#3315704`, `+1 (888) 988-5012`).
+> Built on **Zero Lock-In, Zero Hostage Numbers, Zero Spam Tax** principles to help US **General Contractors & Home Remodelers ($25k–$65k+)**, **Backyard Hardscape Builders ($15k–$40k+; excludes weekly lawn mowing)**, **Roofing**, **Emergency HVAC & Plumbing**, and **Dental Implant** owners audit real-world stacked monthly bills, 12-month auto-renewal traps, 36-month website lock-ins, per-call spam overages, and minute caps across 15 competing platforms before signing any contract.
 
 ---
 
