@@ -1,16 +1,17 @@
-vendor,advertised_price_usd,real_world_monthly_usd,annual_contract_required,cap_or_overage,spanish_surcharge,chinese_owner_summary,star71_keep_number,google_review_and_schema
-CallLume,399-699,399-699,false,Unlimited flat rate (zero overages),0,true,true,true
-Podium,399-599,500-1700+,true,12-month MSA 8.1 30-day auto-renew + ~$500 setup + add-ons/seats + peak mobile app lag,Paid add-on,false,Porting common,Review SMS only
-Avoca,Hidden enterprise,1000-3500+,true,Mandatory annual + ~$600 setup + volume overage risk,0,false,ServiceTitan rollout (2-4 wks),false
-Sameday,449-789,449-1125+,false,500-min ($449) / 1000-min ($789) + overages,0,false,CRM onboarding,false
-Smith.ai,150-500 / 300 live,300-1600+,false,Automated tier +$3/live transfer; Live tier 30 calls + $11.50/call + $1.50 booking + $0.50 SMS,$1.00/call,false,Forwarding/setup,false
-Ruby,245+,500-1200+,false,Strict per-minute bundles incl wrap-up,Varies,false,Forwarding,false
-Hatch,Hidden,700-1500+,true,Mandatory annual contract + usage billing (3.5-3.7 star post-acquisition reviews),Manual,false,CRM required,false
-Broadly,249+,249-449+,true,12-month auto-renewal lock-in reports (BBB/Reddit),Limited,false,Varies,Review links only
-LeadTruffle,349-949 (+199-399 setup),349-1999+,false,300 leads ($349+$199 setup) / 500 leads ($529+$299 setup dedicated num) / 900 leads ($949+$399),0,false,Onboarding required,false
-NiceJob,75-135,75-135+,false,Pure review tool; Sites add-on 36-mo export lock + 6-mo cooldown,0,false,Not a phone dispatch desk,Review links/widgets only
-Goodcall,79-299,79-299+,false,100/500/2000 unique callers + $0.15-$0.79 overage,0,false,Web form,false
-SkipCalls,30-99,30-99,false,Mobile app; promo minute limits; no HIPAA/photo triage,0,false,Forwarding,false
-Aibrify Desk,179,179+,false,400 min cap + $0.30/min overage,0,Voice only,Forwarding,Extra paid add-on
-Welvoca,99-249,99-249+,false,200/600 min cap + $99 setup (China entity / PayPal),0,Voice only,Forwarding,false
-Voxgard,249-549,249-549+,false,300/1000 min + $0.05/SMS + $0.15/MMS,0,Voice only,Forwarding,false
+vendor,url,monthly_usd,annual_contract,unlimited_volume,spanish_free,chinese_owner_summary,star71_keep_number,photo_triage,google_reviews_and_schema
+CallLume,https://calllume.com,199-399 Founding,False,True,True,True,True,True,True
+Podium,https://podium.com,500-1700+ (+500 setup),True,False,False,False,False,False,False
+Smith.ai,https://smith.ai,50-500 auto / 300-1600+ live,False,False,False,False,True,False,False
+Ruby,https://ruby.com,250-1770+ (60s rounding),False,False,False,False,True,False,False
+Sameday,https://gosameday.com,449-1125+ (+min/SMS overages),False,False,True,False,False,False,False
+Hatch,https://usehatchapp.com,700-1500+,True,False,False,False,False,False,False
+Goodcall,https://goodcall.com,79-299+ (+caller overages),False,False,True,False,True,False,False
+Rosie,https://heyrosie.com,49-299+ (+50 SMS pack),False,False,True,False,False,False,False
+Avoca,https://avoca.ai,1000-3500+,True,False,True,False,False,False,False
+Broadly,https://broadly.com,249-449+,True,False,False,False,False,False,False
+LeadTruffle,https://leadtruffle.co,349-1999+ (+199-399 setup),False,False,True,False,False,False,False
+NiceJob,https://nicejob.com,75-135+,False,False,True,False,False,False,False
+SkipCalls,https://skipcalls.com,30-99,False,False,True,False,True,False,False
+Aibrify Desk,https://desk.aibrify.com,179+,False,False,True,False,True,False,False
+Welvoca,https://welvoca.com,99-249+,False,False,True,False,True,False,False
+Voxgard,https://voxgard.com,249-549+,False,False,True,False,True,False,False
