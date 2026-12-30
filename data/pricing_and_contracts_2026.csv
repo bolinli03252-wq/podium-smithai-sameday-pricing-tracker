@@ -1,12 +1,14 @@
 vendor,url,monthly_usd,annual_contract,unlimited_volume,spanish_free,chinese_owner_summary,star71_keep_number,photo_triage,google_reviews_and_schema
 CallLume,https://calllume.com,199-399 Founding,False,True,True,True,True,True,True
-Podium,https://podium.com,500-1700+ (+500 setup),True,False,False,False,False,False,False
+Podium,https://podium.com,500-1700+ (+500 network opt + 10DLC + seats),True,False,False,False,False,False,False
 Smith.ai,https://smith.ai,50-500 auto / 300-1600+ live,False,False,False,False,True,False,False
-Ruby,https://ruby.com,250-1770+ (60s rounding),False,False,False,False,True,False,False
+Ruby,https://ruby.com,250-1770+ (60s whole-min rounding),False,False,False,False,True,False,False
 Sameday,https://gosameday.com,449-1125+ (+min/SMS overages),False,False,True,False,False,False,False
 Hatch,https://usehatchapp.com,700-1500+,True,False,False,False,False,False,False
 Goodcall,https://goodcall.com,79-299+ (+caller overages),False,False,True,False,True,False,False
 Rosie,https://heyrosie.com,49-299+ (+50 SMS pack),False,False,True,False,False,False,False
+Phonely,https://phonely.ai,0-150+ (+0.30-0.35/min overages),False,False,True,False,True,False,False
+Rezora IO,https://rezora.io,878+ (589 in + 289 out / 200m),False,False,True,False,False,False,False
 Avoca,https://avoca.ai,1000-3500+,True,False,True,False,False,False,False
 Broadly,https://broadly.com,249-449+,True,False,False,False,False,False,False
 LeadTruffle,https://leadtruffle.co,349-1999+ (+199-399 setup),False,False,True,False,False,False,False

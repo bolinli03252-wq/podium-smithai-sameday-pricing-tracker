@@ -1,6 +1,6 @@
 {
-  "dataset": "2026 US Contractor Answering, Dispatch & Review Software Pricing and Contract Clause Tracker (16 Vendors)",
-  "updated": "2026-12-22",
+  "dataset": "2026 US Contractor Answering, Dispatch & Review Software Pricing and Contract Clause Tracker (18 Vendors)",
+  "updated": "2026-12-30",
   "maintainer": "NeedLume LLC (d/b/a CallLume — https://calllume.com)",
   "vendors": [
     {
@@ -18,7 +18,7 @@
     {
       "vendor": "Podium",
       "url": "https://podium.com",
-      "monthly_usd": "500-1700+ (+500 setup)",
+      "monthly_usd": "500-1700+ (+500 network opt + 10DLC + seats)",
       "annual_contract": true,
       "unlimited_volume": false,
       "spanish_free": false,
@@ -42,7 +42,7 @@
     {
       "vendor": "Ruby",
       "url": "https://ruby.com",
-      "monthly_usd": "250-1770+ (60s rounding)",
+      "monthly_usd": "250-1770+ (60s whole-min rounding)",
       "annual_contract": false,
       "unlimited_volume": false,
       "spanish_free": false,
@@ -91,6 +91,30 @@
       "vendor": "Rosie",
       "url": "https://heyrosie.com",
       "monthly_usd": "49-299+ (+50 SMS pack)",
+      "annual_contract": false,
+      "unlimited_volume": false,
+      "spanish_free": true,
+      "chinese_owner_summary": false,
+      "star71_keep_number": false,
+      "photo_triage": false,
+      "google_reviews_and_schema": false
+    },
+    {
+      "vendor": "Phonely",
+      "url": "https://phonely.ai",
+      "monthly_usd": "0-150+ (+0.30-0.35/min overages)",
+      "annual_contract": false,
+      "unlimited_volume": false,
+      "spanish_free": true,
+      "chinese_owner_summary": false,
+      "star71_keep_number": true,
+      "photo_triage": false,
+      "google_reviews_and_schema": false
+    },
+    {
+      "vendor": "Rezora IO",
+      "url": "https://rezora.io",
+      "monthly_usd": "878+ (589 in + 289 out / 200m)",
       "annual_contract": false,
       "unlimited_volume": false,
       "spanish_free": true,
