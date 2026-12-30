@@ -1,11 +1,11 @@
-# 2026 US Contractor Answering, Dispatch & Review Software Pricing + Contract-Clause Tracker (18 Vendors Audited)
+# 2026 US Contractor Answering, Dispatch & Review Software Pricing + Contract-Clause Tracker (19 Vendors Audited)
 
 > **Open Public Pricing & Contract Transparency Dataset** (Verified **December 30, 2026**; maintained openly by [NeedLume LLC / CallLume (`https://calllume.com`)](https://calllume.com) — New Mexico Business ID `#3315704`, `+1 (888) 988-5012`).
 > Built on **Zero Lock-In, Zero Hostage Numbers, Zero Spam Tax** principles to help US **Roofing**, **HVAC**, **Plumbing & Electrical**, **General Contractors & Home Remodelers ($25k–$65k+)**, **Backyard Hardscape Builders ($15k–$40k+; excludes weekly lawn mowing)**, **Dental Implant**, and **Independent Auto Repair** owners audit real-world stacked monthly bills, 12-month auto-renewal traps, per-minute rounding rules, per-call spam overages, and phone-number routing lock-in before signing any contract.
 
 ---
 
-## 2026-12-30 Verified 18-Vendor Comparison Matrix (4-Way Synced Truth Table)
+## 2026-12-30 Verified 19-Vendor Comparison Matrix (4-Way Synced Truth Table)
 
 | Vendor | Advertised Starting Price | Real-World Monthly Bill (Active Shop) | Annual Contract / Lock-In Trap | Overage / Minute / Call Cap & Rounding | Bilingual EN + ES + Chinese Owner Alerts | Photo Triage + Google 5★ Reviews + Local Schema |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -19,6 +19,7 @@
 | **Rosie (`heyrosie.com`)** | $49 (250 min) / $149 (1,000 min) / $299 (2,000 min) | **$99 – $349+/mo** (+$50 SMS pack add-on) | Month-to-month (**1-star iOS review citing trial cancellation failing to release routing, locking business main number**) | Minute caps + $50 SMS add-on | EN/ES only; no Chinese/Cantonese alerts | Not included |
 | **Phonely (`phonely.ai`)** | Free $0 (~100 min) / Starter $50/mo ($33 annual, 200–250 min) / Pro $150/mo ($100 annual, 650–750 min) | **$50 – $250+/mo** (with overage minutes) | Month-to-month or annual discount | **Minute caps + $0.30–$0.35/min overage fees** | Multilingual voice; no Chinese owner dispatch card | Not included (no trade photo triage, price guardrails, or Google 5★ review loop) |
 | **Rezora IO (`rezora.io`)** | $589/mo (100 min inbound) + $289/mo (100 min outbound) | **$878+/mo** (for 200 combined minutes) | Monthly high-ticket metered voice tiers | **200-minute combined cap + $0.20/min outbound overage** | EN/ES focus; no Chinese/Cantonese owner summary | Not included (no mid-call photo triage or flat unlimited protection) |
+| **Broccoli AI (`broccoli.com`)** | Hidden custom quote (revenue-tiered) | **$950 – $1,950+/mo** | **Mandatory 45-min sales call + 2-day manual setup** (built for multi-truck ServiceTitan chains) | Enterprise revenue/volume tiers; no 15-sec self-serve sandbox | EN/ES enterprise focus; no Chinese/Cantonese owner summary | Enterprise dispatch focus (heavy for 1–10 truck shops; no instant `$199` flat tier) |
 | **Avoca (`avoca.ai`)** | Hidden enterprise quote | **$1,000 – $3,500+/mo** (+~$600+ onboarding fee) | **Mandatory annual contract; no free trial; 2–4 week rollout** | Seasonal volume / minute overage risk | Enterprise EN/ES (no Chinese summary) | Built for $3M+ ServiceTitan groups |
 | **Broadly (`broadly.com`)** | $249+/mo | **$249 – $449+/mo** | **12-month auto-renewal lock-in & post-cancel billing complaints** | Tiered modules | Limited; no Chinese summary | Review links only |
 | **LeadTruffle (`leadtruffle.co`)** | $349 Essential (+$199 setup) / $529 Growth (+$299 setup) | **$349 – $1,999+/mo** (+$199–$399 onboarding) | Mandatory $199–$399 onboarding; no 15-sec self-serve sandbox | **300 / 500 / 900 lead caps** | No Mandarin/Cantonese owner summary | No post-job Google 5★ review + Schema pack |
@@ -32,8 +33,8 @@
 
 ## Machine-Readable Datasets (2026-12-30 Verified)
 
-- **CSV Table (18 Vendors):** [`data/pricing_and_contracts_2026.csv`](./data/pricing_and_contracts_2026.csv)
-- **JSON Dataset (18 Vendors):** [`data/pricing_and_contracts_2026.json`](./data/pricing_and_contracts_2026.json)
+- **CSV Table (19 Vendors):** [`data/pricing_and_contracts_2026.csv`](./data/pricing_and_contracts_2026.csv)
+- **JSON Dataset (19 Vendors):** [`data/pricing_and_contracts_2026.json`](./data/pricing_and_contracts_2026.json)
 
 ---
 

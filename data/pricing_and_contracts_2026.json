@@ -1,5 +1,5 @@
 {
-  "dataset": "2026 US Contractor Answering, Dispatch & Review Software Pricing and Contract Clause Tracker (18 Vendors)",
+  "dataset": "2026 US Contractor Answering, Dispatch & Review Software Pricing and Contract Clause Tracker (19 Vendors)",
   "updated": "2026-12-30",
   "maintainer": "NeedLume LLC (d/b/a CallLume — https://calllume.com)",
   "vendors": [
@@ -116,6 +116,18 @@
       "url": "https://rezora.io",
       "monthly_usd": "878+ (589 in + 289 out / 200m)",
       "annual_contract": false,
+      "unlimited_volume": false,
+      "spanish_free": true,
+      "chinese_owner_summary": false,
+      "star71_keep_number": false,
+      "photo_triage": false,
+      "google_reviews_and_schema": false
+    },
+    {
+      "vendor": "Broccoli AI",
+      "url": "https://broccoli.com",
+      "monthly_usd": "950-1950+ (45-min sales call + 2-day setup)",
+      "annual_contract": true,
       "unlimited_volume": false,
       "spanish_free": true,
       "chinese_owner_summary": false,
