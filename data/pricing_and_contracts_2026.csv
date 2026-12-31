@@ -9,7 +9,7 @@ Goodcall,https://goodcall.com,79-299+ (+caller overages),False,False,True,False,
 Rosie,https://heyrosie.com,49-299+ (+50 SMS pack),False,False,True,False,False,False,False
 Phonely,https://phonely.ai,0-150+ (+0.30-0.35/min overages),False,False,True,False,True,False,False
 Rezora IO,https://rezora.io,878+ (589 in + 289 out / 200m),False,False,True,False,False,False,False
-Broccoli AI,https://broccoli.com,950-1950+ (45-min sales call + 2-day setup),True,False,True,False,False,False,False
+Broccoli,https://broccoli.com,950-1950+ (45-min sales call + 2-day setup),True,False,True,False,False,False,False
 Avoca,https://avoca.ai,1000-3500+,True,False,True,False,False,False,False
 Broadly,https://broadly.com,249-449+,True,False,False,False,False,False,False
 LeadTruffle,https://leadtruffle.co,349-1999+ (+199-399 setup),False,False,True,False,False,False,False
